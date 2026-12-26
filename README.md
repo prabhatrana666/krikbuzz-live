@@ -5,14 +5,14 @@
 A mobile-first, real-time cricket match centre built with **React, Node.js, Express, MongoDB and WebSockets**. Follow every delivery, track match statistics, predict the next over, compete on leaderboards and interact with AI-powered cricket insights.
 
 <p align="center">
-  <a href="[YOUR_LIVE_URL]">
+  <a href="https://krikbuzz-live-app.netlify.app/">
     <img src="./docs/images/krikbuzz-homepage.png" alt="Krikbuzz Live homepage – real-time cricket match centre" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <a href="[YOUR_LIVE_URL]"><strong>🚀 Live Demo</strong></a> ·
-  <a href="[YOUR_GITHUB_REPOSITORY_URL]"><strong>📂 Source Code</strong></a>
+  <a href="https://krikbuzz-live-app.netlify.app/"><strong>🚀 Live Demo</strong></a> ·
+  <a href="https://github.com/prabhatrana666/krikbuzz-live"><strong>📂 Source Code</strong></a>
 </p>
 
 <p align="center">
@@ -145,7 +145,7 @@ Install the following before running the project:
 ### 1. Clone the repository
 
 ```bash
-git clone [YOUR_GITHUB_REPOSITORY_URL]
+git clone https://github.com/prabhatrana666/krikbuzz-live
 cd krikbuzz-live-project
 ```
 
