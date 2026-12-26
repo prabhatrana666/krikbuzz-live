@@ -6,7 +6,7 @@ A mobile-first, real-time cricket match centre built with **React, Node.js, Expr
 
 <p align="center">
   <a href="https://krikbuzz-live-app.netlify.app/">
-    <img src="./docs/images/krikbuzz-homepage.png" alt="Krikbuzz Live homepage – real-time cricket match centre" width="100%">
+    <img src="./server/src/public/main.png" alt="Krikbuzz Live homepage – real-time cricket match centre" width="100%">
   </a>
 </p>
 
