@@ -1,8 +1,8 @@
 import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {Activity,ArrowUpRight,BrainCircuit,ChevronDown, CircleHelp, Flame, LockKeyhole, MessageCircle, Radio, Send, ShieldCheck, Sparkles, Trophy, UserRound, Wifi, WifiOff} from 'lucide-react';
 
-const API=import.meta.env.VITE_API_URL||'http://localhost:4000';
-const WS=(import.meta.env.VITE_WS_URL||'ws://localhost:4000/ws');
+const API = import.meta.env.VITE_API_URL || 'https://krikbuzz-live-ogcy.onrender.com';
+const WS = import.meta.env.VITE_WS_URL || 'wss://krikbuzz-live-ogcy.onrender.com/ws';
 const buckets=['0-5','6-10','11+'];
 async function request(path,{token,...options}={}) {
   const res=await fetch(API+path,{...options,headers:{'Content-Type':'application/json',...(token?{Authorization:`Bearer ${token}`}:{}) ,...(options.headers||{})}});
